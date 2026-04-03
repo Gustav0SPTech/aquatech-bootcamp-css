@@ -1,0 +1,198 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    /* font-family: "Barlow", sans-serif; */
+    box-sizing: border-box;
+    font-family: Calibri;
+}
+
+.header {
+    background-color: rgb(0, 0, 0); 
+    border-bottom: 2px solid rgb(50, 185, 205);
+    width: 100%;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    max-width: 1200px;
+    margin: 0 auto; 
+    height: 80px; 
+    padding: 0 20px; 
+}
+
+.titulo {
+    color: rgb(50, 185, 205);
+    font-weight: bold;
+    font-style: normal;
+    font-size: 30px;
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+    color: rgb(196, 157, 59); 
+    font-family: sans-serif;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: inherit;
+    font-size: 14px;
+}
+
+.navbar .agora {
+    font-weight: bold;
+    color: rgb(234, 186, 64);
+}
+
+.navbar a:hover {
+    color: rgb(234, 186, 64);    
+}
+
+.banner {
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 650px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner .container {
+    display: flex;
+    color: rgb(255, 255, 255);
+    margin-left: 60px;
+}
+
+.banner .container p {
+    color: white;
+    font-size: 35px;
+    width: 30%;
+}
+
+.banner .container span {
+    color: white;
+    font-weight: bold;
+}
+
+.social {
+    background-color: rgb(198, 198, 198);
+}
+
+
+.boxes {
+    display: flex; 
+    justify-content: space-around;
+    text-align: center; 
+    gap: 10px; 
+    padding: 80px 0;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 1.5rem; 
+    color: rgb(0, 0, 0); 
+    font-size: 20px; 
+    max-width: 300px;
+}
+
+.box img {
+    width: 40%; 
+    max-width: 250px; 
+}
+
+.box h4{
+    font-weight: bold;
+    color: rgb(255, 52, 106);
+}
+
+.box p {
+    width: 70%;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100px;
+    padding: 0px 0px 25px;
+    background-color: rgb(20, 224, 255);
+    color: rgb(252, 248, 248);
+}
+
+.login {
+    background-image: url('../assets/imgs/bg-jelly-fish-para_outras_pags.png');
+    color: rgb(255, 52, 106);
+    min-height: 78vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+}
+
+.card {
+    background-color: rgb(198, 198, 198);
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    padding: 15px 5px 10px;
+}
+
+.card h2 {
+    font-size: 40px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campo {
+    text-align: start;
+    margin: 0 10%;
+}
+
+.campo input {
+    width: 100%; 
+    border: 2px solid rgb(50, 185, 205);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center; /* Centraliza o texto digitado */
+    font-size: 16px; /* Tamanho da fonte */
+}
+
+.botao {
+    color: white;
+    background-color: rgb(255, 52, 106);
+    align-self: center;
+    width: 20%;
+    height: 35px;
+    border: 0px;
+    border-radius: 8px;
+    font-size: 20px;
+    transition: 0.5s;
+}
+
+.botao:hover {
+    background-color: rgb(220, 39, 81);
+    cursor: pointer;
+}
